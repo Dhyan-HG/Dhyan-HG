@@ -68,7 +68,7 @@
 ### 🌐 Connect with Me
 
 <p align="left">
-  <a href="www.linkedin.com/in/dhyan-h-g-3b987a414" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin" /></a>
+  <a href="https://www.linkedin.com/in/dhyan-h-g-3b987a414/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin" /></a>
   <a href="mailto:dyanholegadde@gmail.com"><img src="https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
 </p>
 
